@@ -58,7 +58,7 @@
     "@radix-ui/react-toggle": "^1.2.1",
     "@radix-ui/react-toggle-group": "^1.2.1",
     "@radix-ui/react-tooltip": "^1.4.1",
-    "@sentry/nextjs": "^10.78.0",
+    "@sentry/nextjs": "^11.29.0",
     "@stream-io/node-sdk": "^0.8.15",
     "@stream-io/openai-realtime-api": "^0.3.3",
     "@stream-io/video-react-sdk": "^1.45.1",

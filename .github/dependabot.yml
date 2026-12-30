@@ -10,6 +10,10 @@ updates:
       day: monday
       time: "06:00"
       timezone: Europe/Zurich
+    ignore:
+      # A new Biome fails with the pinned Ultracite preset. Upgrade both by hand.
+      - dependency-name: "@biomejs/biome"
+      - dependency-name: ultracite
     groups:
       minor-and-patch:
         update-types:

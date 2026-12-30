@@ -79,7 +79,7 @@
     "drizzle-orm": "^0.45.4",
     "embla-carousel-react": "^8.6.0",
     "humanize-duration": "^3.35.0",
-    "inngest": "^3.54.2",
+    "inngest": "^4.28.1",
     "input-otp": "^1.5.0",
     "jsonl-parse-stringify": "^1.0.3",
     "lucide-react": "^1.67.0",
